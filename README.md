@@ -4,8 +4,8 @@ AI Engineer building agents, ML tools, and infrastructure. Python + TypeScript.
 
 **Currently working on:**
 
-- [axrAI](https://github.com/axelray-dev/axrAI) — self-hosted AI gateway for managing upstream accounts behind a unified API. Encrypted secrets, customer keys, usage limits, rate limiting, and a private dashboard.
 - [pulse-vendor-risk-agent](https://github.com/axelray-dev/pulse-vendor-risk-agent) — autonomous vendor risk assessment agent using Bright Data, deterministic scoring, and verified evidence collection.
+- Self-hosted AI gateway for managing upstream accounts behind a unified API — encrypted secrets, customer keys, usage limits, rate limiting, and a private dashboard.
 
 **Tech stack:**
 
